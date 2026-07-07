@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		6DDDB5B22FFD236700B47DEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DDDB59C2FFD236600B47DEE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6DDDB5A32FFD236600B47DEE;
+			remoteInfo = "Squirrel-It-Down";
+		};
+		6DDDB5BC2FFD236700B47DEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DDDB59C2FFD236600B47DEE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6DDDB5A32FFD236600B47DEE;
+			remoteInfo = "Squirrel-It-Down";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6DDDB5A42FFD236600B47DEE /* Squirrel-It-Down.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Squirrel-It-Down.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DDDB5B12FFD236700B47DEE /* Squirrel-It-DownTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Squirrel-It-DownTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DDDB5BB2FFD236700B47DEE /* Squirrel-It-DownUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Squirrel-It-DownUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6DDDB5A62FFD236600B47DEE /* Squirrel-It-Down */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Squirrel-It-Down";
+			sourceTree = "<group>";
+		};
+		6DDDB5B42FFD236700B47DEE /* Squirrel-It-DownTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Squirrel-It-DownTests";
+			sourceTree = "<group>";
+		};
+		6DDDB5BE2FFD236700B47DEE /* Squirrel-It-DownUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Squirrel-It-DownUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6DDDB5A12FFD236600B47DEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DDDB5AE2FFD236700B47DEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DDDB5B82FFD236700B47DEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6DDDB59B2FFD236600B47DEE = {
+			isa = PBXGroup;
+			children = (
+				6DDDB5A62FFD236600B47DEE /* Squirrel-It-Down */,
+				6DDDB5B42FFD236700B47DEE /* Squirrel-It-DownTests */,
+				6DDDB5BE2FFD236700B47DEE /* Squirrel-It-DownUITests */,
+				6DDDB5A52FFD236600B47DEE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6DDDB5A52FFD236600B47DEE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6DDDB5A42FFD236600B47DEE /* Squirrel-It-Down.app */,
+				6DDDB5B12FFD236700B47DEE /* Squirrel-It-DownTests.xctest */,
+				6DDDB5BB2FFD236700B47DEE /* Squirrel-It-DownUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6DDDB5A32FFD236600B47DEE /* Squirrel-It-Down */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6DDDB5C52FFD236700B47DEE /* Build configuration list for PBXNativeTarget "Squirrel-It-Down" */;
+			buildPhases = (
+				6DDDB5A02FFD236600B47DEE /* Sources */,
+				6DDDB5A12FFD236600B47DEE /* Frameworks */,
+				6DDDB5A22FFD236600B47DEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6DDDB5A62FFD236600B47DEE /* Squirrel-It-Down */,
+			);
+			name = "Squirrel-It-Down";
+			packageProductDependencies = (
+			);
+			productName = "Squirrel-It-Down";
+			productReference = 6DDDB5A42FFD236600B47DEE /* Squirrel-It-Down.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6DDDB5B02FFD236700B47DEE /* Squirrel-It-DownTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6DDDB5C82FFD236700B47DEE /* Build configuration list for PBXNativeTarget "Squirrel-It-DownTests" */;
+			buildPhases = (
+				6DDDB5AD2FFD236700B47DEE /* Sources */,
+				6DDDB5AE2FFD236700B47DEE /* Frameworks */,
+				6DDDB5AF2FFD236700B47DEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6DDDB5B32FFD236700B47DEE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6DDDB5B42FFD236700B47DEE /* Squirrel-It-DownTests */,
+			);
+			name = "Squirrel-It-DownTests";
+			packageProductDependencies = (
+			);
+			productName = "Squirrel-It-DownTests";
+			productReference = 6DDDB5B12FFD236700B47DEE /* Squirrel-It-DownTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6DDDB5BA2FFD236700B47DEE /* Squirrel-It-DownUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6DDDB5CB2FFD236700B47DEE /* Build configuration list for PBXNativeTarget "Squirrel-It-DownUITests" */;
+			buildPhases = (
+				6DDDB5B72FFD236700B47DEE /* Sources */,
+				6DDDB5B82FFD236700B47DEE /* Frameworks */,
+				6DDDB5B92FFD236700B47DEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6DDDB5BD2FFD236700B47DEE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6DDDB5BE2FFD236700B47DEE /* Squirrel-It-DownUITests */,
+			);
+			name = "Squirrel-It-DownUITests";
+			packageProductDependencies = (
+			);
+			productName = "Squirrel-It-DownUITests";
+			productReference = 6DDDB5BB2FFD236700B47DEE /* Squirrel-It-DownUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6DDDB59C2FFD236600B47DEE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					6DDDB5A32FFD236600B47DEE = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					6DDDB5B02FFD236700B47DEE = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 6DDDB5A32FFD236600B47DEE;
+					};
+					6DDDB5BA2FFD236700B47DEE = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 6DDDB5A32FFD236600B47DEE;
+					};
+				};
+			};
+			buildConfigurationList = 6DDDB59F2FFD236600B47DEE /* Build configuration list for PBXProject "Squirrel-It-Down" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6DDDB59B2FFD236600B47DEE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6DDDB5A52FFD236600B47DEE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6DDDB5A32FFD236600B47DEE /* Squirrel-It-Down */,
+				6DDDB5B02FFD236700B47DEE /* Squirrel-It-DownTests */,
+				6DDDB5BA2FFD236700B47DEE /* Squirrel-It-DownUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6DDDB5A22FFD236600B47DEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DDDB5AF2FFD236700B47DEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DDDB5B92FFD236700B47DEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6DDDB5A02FFD236600B47DEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DDDB5AD2FFD236700B47DEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DDDB5B72FFD236700B47DEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6DDDB5B32FFD236700B47DEE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6DDDB5A32FFD236600B47DEE /* Squirrel-It-Down */;
+			targetProxy = 6DDDB5B22FFD236700B47DEE /* PBXContainerItemProxy */;
+		};
+		6DDDB5BD2FFD236700B47DEE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6DDDB5A32FFD236600B47DEE /* Squirrel-It-Down */;
+			targetProxy = 6DDDB5BC2FFD236700B47DEE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6DDDB5C32FFD236700B47DEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6DDDB5C42FFD236700B47DEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		6DDDB5C62FFD236700B47DEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.co.firefrog.Squirrel-It-Down";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6DDDB5C72FFD236700B47DEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.co.firefrog.Squirrel-It-Down";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6DDDB5C92FFD236700B47DEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.co.firefrog.Squirrel-It-DownTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Squirrel-It-Down.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Squirrel-It-Down";
+			};
+			name = Debug;
+		};
+		6DDDB5CA2FFD236700B47DEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.co.firefrog.Squirrel-It-DownTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Squirrel-It-Down.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Squirrel-It-Down";
+			};
+			name = Release;
+		};
+		6DDDB5CC2FFD236700B47DEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.co.firefrog.Squirrel-It-DownUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Squirrel-It-Down";
+			};
+			name = Debug;
+		};
+		6DDDB5CD2FFD236700B47DEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.co.firefrog.Squirrel-It-DownUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Squirrel-It-Down";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6DDDB59F2FFD236600B47DEE /* Build configuration list for PBXProject "Squirrel-It-Down" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DDDB5C32FFD236700B47DEE /* Debug */,
+				6DDDB5C42FFD236700B47DEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6DDDB5C52FFD236700B47DEE /* Build configuration list for PBXNativeTarget "Squirrel-It-Down" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DDDB5C62FFD236700B47DEE /* Debug */,
+				6DDDB5C72FFD236700B47DEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6DDDB5C82FFD236700B47DEE /* Build configuration list for PBXNativeTarget "Squirrel-It-DownTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DDDB5C92FFD236700B47DEE /* Debug */,
+				6DDDB5CA2FFD236700B47DEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6DDDB5CB2FFD236700B47DEE /* Build configuration list for PBXNativeTarget "Squirrel-It-DownUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DDDB5CC2FFD236700B47DEE /* Debug */,
+				6DDDB5CD2FFD236700B47DEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6DDDB59C2FFD236600B47DEE /* Project object */;
+}
