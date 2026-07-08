@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6D9C08232FFED39400F3FDC8 /* plan-squirrelItDown.prompt.md in Resources */ = {isa = PBXBuildFile; fileRef = 6D9C08222FFED39400F3FDC8 /* plan-squirrelItDown.prompt.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		6DDDB5B22FFD236700B47DEE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,6 +28,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		6D9C08222FFED39400F3FDC8 /* plan-squirrelItDown.prompt.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "plan-squirrelItDown.prompt.md"; sourceTree = "<group>"; };
 		6DDDB5A42FFD236600B47DEE /* Squirrel-It-Down.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Squirrel-It-Down.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		6DDDB5B12FFD236700B47DEE /* Squirrel-It-DownTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Squirrel-It-DownTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		6DDDB5BB2FFD236700B47DEE /* Squirrel-It-DownUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Squirrel-It-DownUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -79,6 +84,7 @@
 				6DDDB5B42FFD236700B47DEE /* Squirrel-It-DownTests */,
 				6DDDB5BE2FFD236700B47DEE /* Squirrel-It-DownUITests */,
 				6DDDB5A52FFD236600B47DEE /* Products */,
+				6D9C08222FFED39400F3FDC8 /* plan-squirrelItDown.prompt.md */,
 			);
 			sourceTree = "<group>";
 		};
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6D9C08232FFED39400F3FDC8 /* plan-squirrelItDown.prompt.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -404,6 +411,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "uk.co.firefrog.Squirrel-It-Down";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -434,6 +442,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "uk.co.firefrog.Squirrel-It-Down";
 				PRODUCT_NAME = "$(TARGET_NAME)";
