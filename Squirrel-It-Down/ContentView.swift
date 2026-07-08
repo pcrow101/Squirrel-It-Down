@@ -6,19 +6,26 @@
 //
 
 import SwiftUI
+import SwiftData
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        VStack(spacing: 16) {
+            HStack(spacing: 16) {
+                TodoListCard(listType: .doItFirst)
+                TodoListCard(listType: .scheduleIt)
+            }
+            HStack(spacing: 16) {
+                TodoListCard(listType: .doItAfter)
+                TodoListCard(listType: .waitAndSee)
+            }
         }
-        .padding()
+        .padding(16)
+        .frame(minWidth: 800, minHeight: 600)
     }
 }
 
 #Preview {
     ContentView()
+        .modelContainer(for: TodoItem.self, inMemory: true)
 }
