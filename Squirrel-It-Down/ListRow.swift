@@ -14,12 +14,17 @@ struct ListRow: View {
     @Bindable var item: TodoItem
     var showsDateColumn: Bool
     var onCommit: () -> Void = {}
+    var focusedItemID: FocusState<UUID?>.Binding
 
     @State private var isShowingDatePicker = false
-    @FocusState private var isTextFieldFocused: Bool
+    @AppStorage(TaskFontSize.storageKey) private var taskFontSizeRawValue: String = TaskFontSize.medium.rawValue
+
+    private var taskFontSize: TaskFontSize {
+        TaskFontSize(rawValue: taskFontSizeRawValue) ?? .medium
+    }
 
     var body: some View {
-        HStack(spacing: 10) {
+        HStack(alignment: .top, spacing: 10) {
             Button {
                 item.isCompleted.toggle()
                 onCommit()
@@ -29,15 +34,22 @@ struct ListRow: View {
                     .foregroundStyle(item.isCompleted ? .secondary : .primary)
             }
             .buttonStyle(.plain)
+            .padding(.top, 1)
 
-            TextField("", text: $item.text, onCommit: onCommit)
+            TextField("", text: $item.text, axis: .vertical)
                 .textFieldStyle(.plain)
-                .focused($isTextFieldFocused)
+                .font(.system(size: taskFontSize.pointSize))
+                .lineLimit(1...6)
+                .focused(focusedItemID, equals: item.id)
                 .strikethrough(item.isCompleted, color: .secondary)
                 .foregroundStyle(item.isCompleted ? .secondary : .primary)
+                .onChange(of: item.text) {
+                    onCommit()
+                }
 
             if showsDateColumn {
                 dateColumn
+                    .padding(.top, 2)
             }
         }
         .padding(.vertical, 4)
@@ -46,26 +58,39 @@ struct ListRow: View {
     @ViewBuilder
     private var dateColumn: some View {
         if let dueDate = item.dueDate {
-            HStack(spacing: 4) {
-                DatePicker(
-                    "",
-                    selection: Binding(
-                        get: { dueDate },
-                        set: { newValue in
-                            item.dueDate = newValue
-                            onCommit()
-                        }
-                    ),
-                    displayedComponents: .date
-                )
-                .labelsHidden()
-                .datePickerStyle(.compact)
+            HStack(spacing: 2) {
+                Button {
+                    isShowingDatePicker = true
+                } label: {
+                    Text(dueDate, format: .dateTime.month(.abbreviated).day())
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                        .fixedSize()
+                }
+                .buttonStyle(.plain)
+                .popover(isPresented: $isShowingDatePicker) {
+                    DatePicker(
+                        "Due date",
+                        selection: Binding(
+                            get: { dueDate },
+                            set: { newValue in
+                                item.dueDate = newValue
+                                onCommit()
+                            }
+                        ),
+                        displayedComponents: .date
+                    )
+                    .datePickerStyle(.graphical)
+                    .labelsHidden()
+                    .padding(8)
+                }
 
                 Button {
                     item.dueDate = nil
                     onCommit()
                 } label: {
                     Image(systemName: "xmark.circle.fill")
+                        .font(.caption2)
                         .foregroundStyle(.tertiary)
                 }
                 .buttonStyle(.plain)
@@ -77,7 +102,7 @@ struct ListRow: View {
                 onCommit()
             } label: {
                 Text("No date")
-                    .font(.caption)
+                    .font(.caption2)
                     .foregroundStyle(.tertiary)
             }
             .buttonStyle(.plain)

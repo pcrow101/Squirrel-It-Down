@@ -15,7 +15,22 @@ struct TodoListCard: View {
 
     @Environment(\.modelContext) private var modelContext
     @Query private var items: [TodoItem]
-    @State private var newItemText: String = ""
+    @FocusState private var focusedItemID: UUID?
+    @AppStorage(TaskFontSize.storageKey) private var taskFontSizeRawValue: String = TaskFontSize.medium.rawValue
+
+    private var taskFontSize: TaskFontSize {
+        TaskFontSize(rawValue: taskFontSizeRawValue) ?? .medium
+    }
+
+    /// Estimated height needed to show every row without internal scrolling,
+    /// so the card grows and shrinks to fit its tasks. Roughly accounts for
+    /// wrapped/multi-line task text via explicit newline counts.
+    private var listContentHeight: CGFloat {
+        let rowHeight = taskFontSize.pointSize + 26
+        let lineCounts = items.map { max(1, $0.text.components(separatedBy: "\n").count) }
+        let totalLines = max(lineCounts.reduce(0, +), 1)
+        return CGFloat(totalLines) * rowHeight + 16
+    }
 
     init(listType: ListType) {
         self.listType = listType
@@ -28,16 +43,35 @@ struct TodoListCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text(listType.title)
-                .font(.headline)
-                .padding(.horizontal, 14)
-                .padding(.top, 12)
+            HStack {
+                Text(listType.title)
+                    .font(.custom("Optima-Bold", size: 18, relativeTo: .headline))
+
+                Spacer()
+
+                Button {
+                    addItem()
+                } label: {
+                    Image(systemName: "plus.circle.fill")
+                        .foregroundStyle(.secondary)
+                }
+                .buttonStyle(.plain)
+                .help("Add a new task")
+            }
+            .padding(.horizontal, 14)
+            .padding(.top, 12)
 
             List {
                 ForEach(items) { item in
-                    ListRow(item: item, showsDateColumn: listType.showsDateColumn, onCommit: save)
+                    ListRow(
+                        item: item,
+                        showsDateColumn: listType.showsDateColumn,
+                        onCommit: save,
+                        focusedItemID: $focusedItemID
+                    )
                         .listRowSeparator(.hidden)
                         .listRowBackground(Color.clear)
+                        .draggable(item.id.uuidString)
                         .swipeActions(edge: .trailing) {
                             Button(role: .destructive) {
                                 delete(item)
@@ -46,6 +80,13 @@ struct TodoListCard: View {
                             }
                         }
                         .contextMenu {
+                            Menu("Move to") {
+                                ForEach(ListType.allCases.filter { $0 != listType }) { destination in
+                                    Button(destination.title) {
+                                        move(item, to: destination)
+                                    }
+                                }
+                            }
                             Button(role: .destructive) {
                                 delete(item)
                             } label: {
@@ -58,10 +99,14 @@ struct TodoListCard: View {
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
             .background(Color.clear)
-
-            addItemField
+            .frame(height: listContentHeight)
+            .dropDestination(for: String.self) { droppedIDs, _ in
+                for idString in droppedIDs {
+                    moveItem(withID: idString)
+                }
+            }
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .frame(maxWidth: .infinity)
         .background(
             RoundedRectangle(cornerRadius: 16, style: .continuous)
                 .fill(listType.color.opacity(0.55))
@@ -72,26 +117,14 @@ struct TodoListCard: View {
         )
     }
 
-    private var addItemField: some View {
-        HStack {
-            Image(systemName: "plus.circle")
-                .foregroundStyle(.secondary)
-            TextField("Add item…", text: $newItemText)
-                .textFieldStyle(.plain)
-                .onSubmit(addItem)
-        }
-        .padding(.horizontal, 14)
-        .padding(.bottom, 12)
-    }
-
     private func addItem() {
-        let trimmed = newItemText.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !trimmed.isEmpty else { return }
         let nextSortOrder = (items.map(\.sortOrder).max() ?? -1) + 1
-        let item = TodoItem(text: trimmed, listType: listType, sortOrder: nextSortOrder)
+        let item = TodoItem(text: "", listType: listType, sortOrder: nextSortOrder)
         modelContext.insert(item)
-        newItemText = ""
         save()
+        DispatchQueue.main.async {
+            focusedItemID = item.id
+        }
     }
 
     private func delete(_ item: TodoItem) {
@@ -106,6 +139,37 @@ struct TodoListCard: View {
             item.sortOrder = index
         }
         save()
+    }
+
+    /// Moves an item into this list's destination list (used by the
+    /// "Move to" context menu), appending it to the end.
+    private func move(_ item: TodoItem, to destination: ListType) {
+        guard destination != item.listType else { return }
+        item.listType = destination
+        item.sortOrder = nextSortOrder(for: destination)
+        save()
+    }
+
+    /// Looks up a `TodoItem` by its `id` string (as dragged via `.draggable`)
+    /// and moves it into this card's list, appending it to the end.
+    private func moveItem(withID idString: String) {
+        guard let uuid = UUID(uuidString: idString) else { return }
+        let descriptor = FetchDescriptor<TodoItem>(
+            predicate: #Predicate<TodoItem> { $0.id == uuid }
+        )
+        guard let item = try? modelContext.fetch(descriptor).first else { return }
+        move(item, to: listType)
+    }
+
+    /// The next available sort order for appending an item to the end of
+    /// the given list type's items.
+    private func nextSortOrder(for destination: ListType) -> Int {
+        let rawValue = destination.rawValue
+        let descriptor = FetchDescriptor<TodoItem>(
+            predicate: #Predicate<TodoItem> { $0.listTypeRawValue == rawValue }
+        )
+        let destinationItems = (try? modelContext.fetch(descriptor)) ?? []
+        return (destinationItems.map(\.sortOrder).max() ?? -1) + 1
     }
 
     private func save() {

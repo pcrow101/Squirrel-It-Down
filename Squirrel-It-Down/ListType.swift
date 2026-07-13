@@ -21,7 +21,7 @@ enum ListType: Int, Codable, CaseIterable, Identifiable {
         case .doItFirst: return "Do It First"
         case .scheduleIt: return "Schedule It"
         case .doItAfter: return "Do It After"
-        case .waitAndSee: return "Wait and See"
+        case .waitAndSee: return "Wait And See"
         }
     }
 
