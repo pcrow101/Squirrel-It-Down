@@ -28,7 +28,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		6D9C08222FFED39400F3FDC8 /* plan-squirrelItDown.prompt.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "plan-squirrelItDown.prompt.md"; sourceTree = "<group>"; };
+		6D9C08222FFED39400F3FDC8 /* plan-squirrelItDown.prompt.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "plan-squirrelItDown.prompt.md"; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.markdown; };
 		6DDDB5A42FFD236600B47DEE /* Squirrel-It-Down.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Squirrel-It-Down.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		6DDDB5B12FFD236700B47DEE /* Squirrel-It-DownTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Squirrel-It-DownTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		6DDDB5BB2FFD236700B47DEE /* Squirrel-It-DownUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Squirrel-It-DownUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };

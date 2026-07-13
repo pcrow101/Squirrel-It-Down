@@ -19,6 +19,10 @@ struct Squirrel_It_DownApp: App {
         .modelContainer(modelContainer)
         .defaultSize(width: 900, height: 700)
         .windowResizability(.contentSize)
+
+        Settings {
+            SettingsView()
+        }
     }
 
     /// Builds a SwiftData `ModelContainer`. When `StorageConfig.useCloudKitSync`
